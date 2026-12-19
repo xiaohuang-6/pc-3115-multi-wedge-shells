@@ -1,0 +1,31 @@
+{
+  "pc": "PC-3115",
+  "short": "multi-wedge-shells",
+  "title_line": "Strict Dirichlet Riesz-mean bounds for all sigma in [0, 1) on d-dimensional multi-wedge spherical shells, multi-wedge balls, sub-orthant cuts, and their products",
+  "claim": "partial result",
+  "open_part": "Proves the sharp strict bound R_sigma(W; E) < L_{sigma,d}^{sc} |W| E^{sigma+d/2} for all sigma >= 0 and all E > 0 on all non-tiling, generally non-convex and (at angle 2*pi) non-Lipschitz multi-wedge spherical shells/balls W_{r,R;alpha,q}^d (d >= 2, m >= 1, 0 <= r < R, alpha_j in (0, 2*pi], 0 <= q <= d-2m) and their products with any bounded open Omega' in R^k; the full problem over all bounded open domains remains open.",
+  "prior_issues": [],
+  "sources": [
+    "https://publications.mfo.de/bitstream/handle/mfo/3107/OWR_2009_06.pdf",
+    "https://arxiv.org/abs/2410.04769",
+    "https://doi.org/10.1007/s00222-025-01352-x",
+    "https://arxiv.org/abs/2407.11808",
+    "https://arxiv.org/abs/2502.02388",
+    "https://arxiv.org/abs/1509.06705",
+    "https://link.springer.com/article/10.1007/s13324-024-01008-8",
+    "https://link.springer.com/article/10.1007/s00222-023-01198-1",
+    "https://borowiecki.dev/pdf/2505.21737",
+    "https://arxiv.org/abs/2505.21737",
+    "https://arxiv.org/abs/2610.27707",
+    "https://arxiv.org/abs/2610.19461",
+    "https://dlmf.nist.gov/10.2",
+    "https://dlmf.nist.gov/10.5",
+    "https://dlmf.nist.gov/10.6",
+    "https://dlmf.nist.gov/10.8",
+    "https://dlmf.nist.gov/10.9",
+    "https://dlmf.nist.gov/10.17",
+    "https://dlmf.nist.gov/10.21",
+    "https://dlmf.nist.gov/10.32",
+    "https://dlmf.nist.gov/18.3"
+  ]
+}

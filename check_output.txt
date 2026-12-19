@@ -1,0 +1,128 @@
+=== EXACT ALGEBRA & GENERATING FUNCTIONS ===
+{
+  "ode_rational_cases": 180,
+  "gen_fn_max_d": 9,
+  "psi_rational_checks": 960,
+  "max_psi_ratio": 1.0,
+  "c_3_4": 0.69635,
+  "c_11_10": 0.764773,
+  "c_7_4": 0.827394,
+  "phi_star_3c": 0.071708,
+  "c11_sq_over_8": 0.07311,
+  "ratio_3d_iii": 2.890049
+}
+=== FLINT.ARB BOX CERTIFICATES (SUBCASES 2d, 3d, 4c) ===
+{
+  "case4c_3a": {
+    "leaves": 96,
+    "max_ub": -8.844339622641509e-05,
+    "target": 0.0
+  },
+  "case4c_3b1": {
+    "leaves": 6,
+    "max_ub": 0.9689888112648452,
+    "target": 1.0
+  },
+  "case4c_3b2": {
+    "leaves": 946,
+    "max_ub": 0.9999661899129676,
+    "target": 1.0
+  },
+  "case4c_3b3": {
+    "leaves": 432,
+    "max_ub": 0.9995895687217997,
+    "target": 1.0
+  },
+  "case2d_p1": {
+    "leaves": 3,
+    "max_ub": 0.9895588644211886,
+    "target": 1.0
+  },
+  "case2d_p2": {
+    "leaves": 12,
+    "max_ub": 0.9828483154822588,
+    "target": 1.0
+  },
+  "case2d_p3": {
+    "leaves": 8,
+    "max_ub": 0.9612347529890146,
+    "target": 1.0
+  },
+  "case3d_gap065": {
+    "leaves": 22,
+    "max_ub": 0.04891467821176752,
+    "target": 0.05
+  }
+}
+=== BESSEL PHASE & INVERSE-ACTION BOUNDS ===
+{
+  "euler_bound_lhs": -0.809079,
+  "j0_half": 0.9384698072408129,
+  "y0_half": -0.44451873350670656,
+  "j0_one": 0.7651976865579666,
+  "y0_one": 0.08825696421567696,
+  "M_nu_checks": 48,
+  "max_M_ratio": 0.9999580463837227,
+  "bessel_zero_checks": 40,
+  "min_G_gap": 0.001997872010971878,
+  "action_checks": 120,
+  "min_norm_action_margin": 0.009575064300451429
+}
+=== LEMMA 4 INTERMEDIATE SUBCASE ADVERSARIAL CHECKS ===
+{
+  "counterexamples_confirmed": [
+    {
+      "rho": 0.5,
+      "K": 10.0,
+      "int_q": 2.215205,
+      "old_claim": 2.5,
+      "new_lb": 2.204167
+    },
+    {
+      "rho": 0.5,
+      "K": 5.5,
+      "int_q": 1.1422,
+      "old_claim": 1.375,
+      "new_lb": 1.132618
+    }
+  ],
+  "subcase_counts": {
+    "2a": 4,
+    "2b": 3,
+    "2c": 4,
+    "2d": 4,
+    "3a": 2,
+    "3b": 6,
+    "3c": 4,
+    "3d_i": 4,
+    "3d_ii": 1,
+    "3d_iii": 2,
+    "4a": 1,
+    "4b": 2,
+    "4c": 2,
+    "sublemma_A1": 19,
+    "sublemma_A2": 15,
+    "sublemma_B": 14,
+    "sublemma_C": 34
+  },
+  "case3d_hard_pos_hits": 2
+}
+=== ACTUAL DIRICHLET SPECTRA & RIESZ MEANS ===
+  d=2 m=1 q=0 rho=0.0 K=15.0 n=   46 R0/W=0.817778 R0.5/W=0.798236  2D cracked disk (non-Lipschitz)
+  d=2 m=1 q=0 rho=0.5 K=18.0 n=   44 R0/W=0.724280 R0.5/W=0.709108  2D cracked annulus (rho=0.5)
+  d=2 m=1 q=0 rho=0.8 K=28.0 n=   31 R0/W=0.585790 R0.5/W=0.565423  2D 3/4 annulus (non-convex, rho=0.8)
+  d=3 m=1 q=0 rho=0.0 K=12.0 n=   80 R0/W=0.654498 R0.5/W=0.625002  3D cracked ball (non-convex, non-Lipschitz)
+  d=3 m=1 q=0 rho=0.0 K=12.0 n=   57 R0/W=0.621774 R0.5/W=0.599065  3D 3/4 ball wedge (non-convex)
+  d=3 m=1 q=0 rho=0.0 K=12.0 n=   24 R0/W=0.560999 R0.5/W=0.508408  3D convex ball wedge (0.7*pi)
+  d=3 m=1 q=0 rho=0.0 K=12.0 n=   13 R0/W=0.472527 R0.5/W=0.410451  3D irrational wedge (alpha=sqrt(2))
+  d=3 m=1 q=0 rho=0.5 K=16.0 n=  170 R0/W=0.670569 R0.5/W=0.620430  3D cracked spherical shell (rho=0.5)
+  d=3 m=1 q=0 rho=0.5 K=16.0 n=  124 R0/W=0.652161 R0.5/W=0.607895  3D 3/4 spherical shell wedge (non-convex)
+  d=3 m=1 q=0 rho=0.9 K=45.0 n=  930 R0/W=0.532401 R0.5/W=0.426380  3D thin cracked shell (rho=0.9)
+  d=3 m=1 q=1 rho=0.5 K=16.0 n=   76 R0/W=0.599567 R0.5/W=0.546192  3D cracked upper hemispherical shell (q=1)
+  d=4 m=2 q=0 rho=0.0 K=10.0 n=   67 R0/W=0.428800 R0.5/W=0.347112  4D doubly-cracked ball (m=2)
+  d=4 m=2 q=0 rho=0.0 K=10.0 n=   12 R0/W=0.256000 R0.5/W=0.235246  4D bi-wedge ball (non-convex, m=2)
+  d=4 m=2 q=0 rho=0.4 K=12.0 n=   97 R0/W=0.409664 R0.5/W=0.374379  4D bi-wedge spherical shell (m=2, rho=0.4)
+  d=4 m=1 q=0 rho=0.0 K=10.0 n=   78 R0/W=0.499200 R0.5/W=0.423924  4D cracked ball (m=1, delta=2)
+  d=5 m=2 q=0 rho=0.0 K= 9.0 n=   26 R0/W=0.207492 R0.5/W=0.163379  5D bi-wedge ball (m=2, delta=1)
+  4D product (3D cracked ball x (0,1), K=12): R0/W=0.458149
+SUMMARY_JSON: {"status": "PASS", "pc": "PC-3115", "ode_rational_cases": 180, "psi_rational_checks": 960, "cert_total_leaves": 1525, "bessel_zero_checks": 40, "action_checks": 120, "lemma4_subcase_total": 121, "case3d_hard_pos_hits": 2, "min_norm_action_margin": 0.009575, "n_domains": 16, "total_eigs_counted": 1875, "product_4d_ratio_s0": 0.458149, "max_ratio_by_sigma": {"0": 0.817778, "0.01": 0.817603, "0.1": 0.815348, "0.25": 0.809759, "0.5": 0.798236, "0.75": 0.786072, "0.95": 0.776491, "1": 0.774139}}
